@@ -28,14 +28,30 @@ section{padding:75px 0}.section-intro{max-width:760px;margin-bottom:26px}.sectio
 .pillar-head p{min-height:3.3em}
 @media(min-width:701px){.pillar-head{min-height:147px}}
 @media(max-width:700px){.pillar-head p{min-height:auto}}
+
+.nav-end{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.language-switch{display:inline-flex;align-items:center;gap:5px;color:var(--honey-ink)}
+.language-switch select{appearance:auto;max-width:145px;font:inherit;font-size:.85rem;font-weight:650;color:var(--ink);background:var(--paper);border:1px solid #d7b460;border-radius:10px;padding:10px 6px;cursor:pointer}
+.language-switch select:focus-visible{outline:3px solid #a66e0c;outline-offset:3px}
+.language-fallback{display:flex;gap:8px;flex-wrap:wrap;font-size:.78rem}
+@media(max-width:1100px){.nav{gap:12px}.navlinks{gap:12px;flex-wrap:wrap}.nav-end{gap:8px}}
+@media(max-width:850px){.nav{flex-wrap:wrap;padding:9px 0;gap:10px}.navlinks{order:3;flex:0 0 100%;justify-content:space-between;gap:8px;padding:6px 0 3px}}
+@media(max-width:430px){.nav{justify-content:space-between;gap:8px}.nav-end{flex-wrap:wrap;justify-content:flex-end;gap:6px;flex-shrink:1}.language-switch select{font-size:.77rem;padding:8px 4px;max-width:106px}.navlinks{justify-content:flex-start;column-gap:13px}.navlinks a{font-size:.78rem}.nav .btn{font-size:.78rem;padding:9px 10px}.brand strong{font-size:1rem}}
+@media(max-width:355px){.nav-end{flex:0 0 100%;justify-content:space-between}}
 </style>
+<link rel="canonical" href="https://littleheavenhabits.github.io/little-heaven/">
+<link rel="alternate" hreflang="en" href="https://littleheavenhabits.github.io/little-heaven/">
+<link rel="alternate" hreflang="fr" href="https://littleheavenhabits.github.io/little-heaven/index-fr.html">
+<link rel="alternate" hreflang="nl" href="https://littleheavenhabits.github.io/little-heaven/index-nl.html">
+<link rel="alternate" hreflang="ro" href="https://littleheavenhabits.github.io/little-heaven/index-ro.html">
+<link rel="alternate" hreflang="x-default" href="https://littleheavenhabits.github.io/little-heaven/">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><nav class="wrap nav" aria-label="Main navigation">
 <a class="brand" href="#home"><img src="images/logo.png" alt="" width="37" height="37"><strong>Little Heaven<br>Habits</strong></a>
 <div class="navlinks"><a href="#explore">Explore the app</a><a href="#approach">Our approach</a><a href="#privacy">Your privacy</a></div>
-<a class="btn small" href="https://play.google.com/store/apps/details?id=app.littleheaven.habits"><span class="playmark" aria-hidden="true"></span>Google Play</a>
+<div class="nav-end"><div class="language-switch"><span aria-hidden="true">🌐</span><select aria-label="Select language" onchange="if(this.value) window.location.href=this.value+window.location.hash"><option value="index.html" lang="en" selected>English</option><option value="index-fr.html" lang="fr">Français</option><option value="index-nl.html" lang="nl">Nederlands</option><option value="index-ro.html" lang="ro">Română</option></select></div><noscript><div class="language-fallback"><a href="index.html" hreflang="en" lang="en">English</a> <a href="index-fr.html" hreflang="fr" lang="fr">Français</a> <a href="index-nl.html" hreflang="nl" lang="nl">Nederlands</a> <a href="index-ro.html" hreflang="ro" lang="ro">Română</a></div></noscript><a class="btn small" href="https://play.google.com/store/apps/details?id=app.littleheaven.habits"><span class="playmark" aria-hidden="true"></span>Google Play</a></div>
 </nav></header>
 <main id="main">
 <div class="hero" id="home"><div class="wrap hero-layout">

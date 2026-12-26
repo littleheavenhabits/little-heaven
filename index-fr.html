@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Heaven Habits | De petits pas, de vrais progrès</title>
+<meta name="description" content="Créez des habitudes durables, concentrez-vous, apprenez, lisez et créez des liens. Little Heaven Habits est une application Android gratuite et hors ligne pour les adolescents et les adultes.">
+<meta name="theme-color" content="#fff8e9">
+<link rel="icon" href="images/logo.png" type="image/png">
+<style>
+:root{--ink:#342b20;--muted:#60513d;--honey:#edb83f;--honey-ink:#8c5c0b;--pale:#fbeac2;--cream:#fff8e9;--paper:#fffdf6;--gold:#c68c20;--line:#ead9af;--shadow:0 12px 40px #9e782414;--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}button,a,summary{touch-action:manipulation}a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #a66e0c;outline-offset:4px}img{display:block;max-width:100%}.wrap{max-width:1180px;width:calc(100% - 64px);margin:0 auto}.serif,h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;letter-spacing:-.03em}h1{font-size:clamp(3.2rem,6.1vw,5.25rem);margin:.35em 0 .23em}h2{font-size:clamp(2.2rem,4vw,3.8rem);margin:.35em 0}h3{font-size:1.7rem;margin:0 0 .5rem}p{margin:.65em 0}.eyebrow{font-size:.77rem;letter-spacing:.14em;text-transform:uppercase;font-weight:750;color:#8c5c0b}.skip{position:absolute;left:1rem;top:-150px;background:white;padding:.7rem;z-index:10}.skip:focus{top:1rem}
+header{background:#fff8e9f2;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.nav{display:flex;align-items:center;justify-content:space-between;gap:26px;min-height:77px}.brand{display:flex;gap:10px;align-items:center;text-decoration:none;flex-shrink:0}.brand img{width:37px;height:37px;border-radius:11px}.brand strong{font-family:Georgia,serif;font-size:1.2rem;line-height:1.1}.navlinks{display:flex;gap:25px;align-items:center}.navlinks a{font-size:.875rem;text-decoration:none;font-weight:600;color:#665128}.navlinks a:hover{text-decoration:underline;text-underline-offset:5px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:1px solid transparent;text-decoration:none;border-radius:12px;padding:13px 20px;font-weight:700;background:var(--honey);color:#392a11;line-height:1.35}.btn:hover{background:#dda529}.btn.small{font-size:.875rem;padding:11px 15px}.btn.outline{color:var(--honey-ink);border-color:#d7b460;background:transparent}.btn.outline:hover{background:#f9e9bd}
+.hero{padding:clamp(45px,7vw,100px) 0 42px}.hero-layout{display:grid;grid-template-columns:1.03fr .97fr;gap:50px;align-items:center}.hero p.lead{font-size:1.19rem;max-width:540px;color:var(--muted);line-height:1.65;margin:1.2em 0}.hero h1 em{color:var(--honey-ink);font-weight:400}.promise{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:25px 0}.promise div{background:#f9e7b5;border:1px solid #e7c772;padding:13px 14px;border-radius:13px;font-size:1.15rem;font-weight:800;color:var(--honey-ink)}.promise span{display:block;color:#655036;font-size:.83rem;font-weight:500;line-height:1.3;margin-top:3px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.playmark{width:0;height:0;border-left:15px solid #392a11;border-top:9px solid transparent;border-bottom:9px solid transparent}.micro{font-size:.83rem;color:var(--muted);margin:12px 0}
+.hero-visual{position:relative;border-radius:34px;background:radial-gradient(ellipse at 70% 8%,#fff0bd 0%,transparent 55%),linear-gradient(140deg,#f7d67e,#e4ad37);min-height:530px;display:grid;place-items:center;overflow:hidden;padding:38px 26px}.hero-visual:before{content:"";position:absolute;inset:30px;border:1px solid #fff7;border-radius:50% 50% 18% 18%;pointer-events:none}.hero-visual:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #fff3;border-radius:50%;right:-200px;bottom:-180px;pointer-events:none}.device-group{display:flex;align-items:center;justify-content:center;gap:14px;position:relative;z-index:1}.device{width:43%;max-width:222px;overflow:hidden;border:7px solid #3c352e;border-radius:26px;box-shadow:0 20px 35px #6d4d1640;background:#3c352e}.device img{width:100%;height:auto}.device.first{transform:translateY(-9px) rotate(-5deg)}.device.second{transform:translateY(25px) rotate(5deg)}.visual-caption{position:absolute;bottom:15px;color:#43300e;font-size:.79rem;letter-spacing:.035em;font-weight:650;z-index:2}
+section{padding:75px 0}.section-intro{max-width:760px;margin-bottom:26px}.section-intro p{color:var(--muted);font-size:1.08rem}.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.pillar{border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:100px;align-self:start}.pillar-head{padding:24px 24px 6px}.glyph{display:grid;place-items:center;width:45px;height:45px;border-radius:13px;font-weight:700;font-size:1.3rem;margin-bottom:20px;background:#f9e7b5;color:var(--honey-ink)}.pillar:nth-child(2) .glyph{background:#faeac4;color:#8c5c0b}.pillar:nth-child(3) .glyph{background:#f8e1ad;color:#8c5c0b}.pillar-head p{min-height:52px;color:var(--muted);margin:.6em 0 1.2em}.pillar details{border-top:1px solid var(--line)}summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 24px;font-weight:700;color:#855507}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:1.45rem;font-weight:400;line-height:1;border:1px solid #d7b460;border-radius:50%;width:30px;height:30px;text-align:center;padding-top:1px;flex-shrink:0}details[open] summary::after{content:"−";background:var(--pale)}summary:hover{background:#fff3d4}.features{margin:0;padding:0 24px 18px;list-style:none}.features li{padding:12px 0;border-top:1px solid #f0e2c4;line-height:1.5}.features strong{display:block;font-size:.96rem;color:var(--ink)}.features span{font-size:.88rem;color:var(--muted);display:block;margin-top:3px}.section-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.section-nav a{border:1px solid var(--line);padding:9px 14px;border-radius:100px;text-decoration:none;font-weight:650;font-size:.9rem}.section-nav a:hover{background:#f9e9bf}
+.method{background:#fbecc7;border-block:1px solid #ead396}.method-layout{display:grid;grid-template-columns:.94fr 1.06fr;gap:70px;align-items:center}.method-visual{display:flex;align-items:center;justify-content:center;border-radius:26px;padding:30px;background:linear-gradient(135deg,#f7dd98,#e3ac37)}.method-visual img{border:5px solid #3c352e;border-radius:24px;width:100%;max-width:300px;height:auto;box-shadow:0 14px 30px #6d4d1635}.landscape-section{background:#fbecc7;padding:36px 0 75px}.landscape-visual{border-radius:26px;padding:30px;background:linear-gradient(135deg,#f7dd98,#e3ac37)}.landscape-device{max-width:1000px;margin:0 auto;border:5px solid #3c352e;border-radius:24px;overflow:hidden;background:#3c352e;box-shadow:0 14px 30px #6d4d1635}.landscape-screen{position:relative;width:100%;aspect-ratio:852/381;overflow:hidden}.landscape-screen img{position:absolute;left:50%;top:50%;width:calc(100% * 381 / 852);max-width:none;height:auto;transform:translate(-50%,-50%) rotate(-90deg)}.principles{list-style:none;padding:0;margin:20px 0}.principles li{border-top:1px solid #e5cc8d;padding:15px 0}.principles li strong{font-size:1.05rem;display:block}.principles li span{color:var(--muted);font-size:.96rem}
+.privacy{background:linear-gradient(125deg,#fae5a5 0%,#edbb4d 100%);color:#38290e}.privacy-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}.privacy .eyebrow{color:#674509}.privacy p{color:#4d3817}.privacy h2{color:#38290e}.privacy-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.privacy-item{padding:21px;border-radius:18px;border:1px solid #a87b2840;background:#fff9e58c}.privacy-item strong{display:block;font-size:1.15rem}.privacy-item p{font-size:.93rem;margin:5px 0 0;line-height:1.5}.privacy-note{font-size:.86rem;line-height:1.5;margin-top:20px!important}.privacy a{color:#4d340b;text-underline-offset:3px}
+.final-cta{text-align:center;background:#fff3d4}.final-cta p{max-width:600px;margin:1rem auto;color:var(--muted)}.final-cta .btn{margin:12px 0}.foot{padding:32px 0;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}.foot-layout{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.foot-links{display:flex;gap:18px;flex-wrap:wrap}.foot a{text-decoration:none}.foot a:hover{text-decoration:underline}
+@media(min-width:1000px){.hero-visual{min-height:570px}}
+@media(max-width:900px){.wrap{width:calc(100% - 40px)}.navlinks{gap:15px}.navlinks a{font-size:.8rem}.hero-layout,.method-layout,.privacy-layout{gap:32px}.hero-visual{min-height:440px;padding:28px 15px}.pillar-head{padding:20px 18px 4px}summary{padding:15px 18px}.features{padding:0 18px 15px}.hero h1{font-size:clamp(3rem,6vw,4.5rem)}}
+@media(max-width:700px){.wrap{width:calc(100% - 32px)}.nav{gap:10px;min-height:64px;flex-wrap:wrap;padding:9px 0}.navlinks{order:3;flex:0 0 100%;justify-content:space-between;gap:8px;padding:6px 0 3px}.nav .btn{font-size:.78rem;padding:9px 12px}.brand img{width:34px;height:34px}.brand strong{font-size:1.06rem}.hero-layout,.method-layout,.privacy-layout{grid-template-columns:1fr;gap:25px}.hero{padding:38px 0 18px}.hero h1{font-size:clamp(3.1rem,12vw,4.7rem)}.hero-visual{min-height:440px;padding:25px 18px}.device{width:42%;max-width:185px;border-radius:21px;border-width:5px}.device.second{transform:translateY(15px) rotate(4deg)}.device.first{transform:translateY(-8px) rotate(-4deg)}.promise{gap:8px}.promise div{padding:11px;font-size:1.03rem}.promise span{font-size:.78rem}.pillars{grid-template-columns:1fr}.pillar-head p{min-height:auto}.pillar-head{padding:22px 22px 8px}summary{padding:16px 22px}.features{padding:0 22px 18px}section{padding:52px 0}.method-visual,.landscape-visual{padding:18px}.method-visual img{max-width:280px}.landscape-section{padding:24px 0 52px}.landscape-device{border-radius:17px;border-width:4px}.privacy-grid{gap:8px}.privacy-item{padding:15px}.privacy-item strong{font-size:1.02rem}.privacy-item p{font-size:.86rem}}
+@media(max-width:370px){.hero-visual{min-height:350px}.navlinks a{font-size:.75rem}.privacy-grid{grid-template-columns:1fr}.promise{grid-template-columns:1fr}.nav .btn{padding:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.pillar-art{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:#f6dda0}
+.pillar-head{padding-top:22px}
+.pillar-head p{min-height:3.3em}
+@media(min-width:701px){.pillar-head{min-height:147px}}
+@media(max-width:700px){.pillar-head p{min-height:auto}}
+
+.nav-end{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.language-switch{display:inline-flex;align-items:center;gap:5px;color:var(--honey-ink)}
+.language-switch select{appearance:auto;max-width:145px;font:inherit;font-size:.85rem;font-weight:650;color:var(--ink);background:var(--paper);border:1px solid #d7b460;border-radius:10px;padding:10px 6px;cursor:pointer}
+.language-switch select:focus-visible{outline:3px solid #a66e0c;outline-offset:3px}
+.language-fallback{display:flex;gap:8px;flex-wrap:wrap;font-size:.78rem}
+@media(max-width:1100px){.nav{gap:12px}.navlinks{gap:12px;flex-wrap:wrap}.nav-end{gap:8px}}
+@media(max-width:850px){.nav{flex-wrap:wrap;padding:9px 0;gap:10px}.navlinks{order:3;flex:0 0 100%;justify-content:space-between;gap:8px;padding:6px 0 3px}}
+@media(max-width:430px){.nav{justify-content:space-between;gap:8px}.nav-end{flex-wrap:wrap;justify-content:flex-end;gap:6px;flex-shrink:1}.language-switch select{font-size:.77rem;padding:8px 4px;max-width:106px}.navlinks{justify-content:flex-start;column-gap:13px}.navlinks a{font-size:.78rem}.nav .btn{font-size:.78rem;padding:9px 10px}.brand strong{font-size:1rem}}
+@media(max-width:355px){.nav-end{flex:0 0 100%;justify-content:space-between}}
+</style>
+<link rel="canonical" href="https://littleheavenhabits.github.io/little-heaven/index-fr.html">
+<link rel="alternate" hreflang="en" href="https://littleheavenhabits.github.io/little-heaven/">
+<link rel="alternate" hreflang="fr" href="https://littleheavenhabits.github.io/little-heaven/index-fr.html">
+<link rel="alternate" hreflang="nl" href="https://littleheavenhabits.github.io/little-heaven/index-nl.html">
+<link rel="alternate" hreflang="ro" href="https://littleheavenhabits.github.io/little-heaven/index-ro.html">
+<link rel="alternate" hreflang="x-default" href="https://littleheavenhabits.github.io/little-heaven/">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header><nav class="wrap nav" aria-label="Navigation principale">
+<a class="brand" href="#home"><img src="images/logo.png" alt="" width="37" height="37"><strong>Little Heaven<br>Habits</strong></a>
+<div class="navlinks"><a href="#explore">Découvrir l’application</a><a href="#approach">Notre approche</a><a href="#privacy">Votre vie privée</a></div>
+<div class="nav-end"><div class="language-switch"><span aria-hidden="true">🌐</span><select aria-label="Choisir la langue" onchange="if(this.value) window.location.href=this.value+window.location.hash"><option value="index.html" lang="en">English</option><option value="index-fr.html" lang="fr" selected>Français</option><option value="index-nl.html" lang="nl">Nederlands</option><option value="index-ro.html" lang="ro">Română</option></select></div><noscript><div class="language-fallback"><a href="index.html" hreflang="en" lang="en">English</a> <a href="index-fr.html" hreflang="fr" lang="fr">Français</a> <a href="index-nl.html" hreflang="nl" lang="nl">Nederlands</a> <a href="index-ro.html" hreflang="ro" lang="ro">Română</a></div></noscript><a class="btn small" href="https://play.google.com/store/apps/details?id=app.littleheaven.habits"><span class="playmark" aria-hidden="true"></span>Google Play</a></div>
+</nav></header>
+<main id="main">
+<div class="hero" id="home"><div class="wrap hero-layout">
+<div>
+<div class="eyebrow">Habitudes · Apprentissage · Relations</div>
+<h1>De petits pas.<br><em>De vrais progrès.</em></h1>
+<p class="lead">Construisez une vie que vous aimez, petit à petit. Little Heaven réunit des outils pratiques pour atteindre vos objectifs, apprendre tout au long de la vie et partager des moments précieux avec les autres, dans un espace chaleureux et bienveillant.</p>
+<div class="promise"><div>100 % gratuit<span>Sans publicité. Sans achats intégrés.</span></div><div>100 % hors ligne<span>Par défaut, vos données restent sur votre appareil.</span></div></div>
+<div class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=app.littleheaven.habits"><span class="playmark" aria-hidden="true"></span>Disponible sur Google Play</a><a class="btn outline" href="#explore">Découvrir les outils</a></div>
+<p class="micro">Pour Android · Pour les adolescents dès 13 ans et les adultes</p>
+</div>
+<div class="hero-visual">
+<div class="device-group"><div class="device first"><img src="images/screen-3.png" alt="Suivi des habitudes Little Heaven avec les habitudes du jour et les progrès de la semaine" width="268" height="592"></div><div class="device second"><img src="images/screen-2.png" alt="Outils Little Heaven, dont un minuteur de concentration, une liseuse et des exercices de mathématiques" width="274" height="592"></div></div>
+<div class="visual-caption">Captures réelles de l’application</div>
+</div>
+</div></div>
+<section id="explore"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">Découvrir Little Heaven</div><h2>Une application, mille façons de progresser.</h2><p>Choisissez ce qui compte pour vous. Découvrez les outils à votre rythme.</p></div>
+<div class="pillars">
+<article class="pillar" id="goals"><img class="pillar-art" src="images/goals-study.webp" width="1000" height="563" alt="Bureau ensoleillé avec un journal, des livres et une vue sur un jardin paisible" loading="lazy"><div class="pillar-head"><h3>Atteignez vos objectifs</h3><p>Avancez un pas à la fois. Transformez vos grands objectifs en petites actions réalisables.</p></div>
+<details><summary>Habitudes et concentration</summary><ul class="features">
+<li><strong>Suivi flexible des habitudes</strong><span>Créez des routines adaptées à votre emploi du temps. Célébrez vos progrès cumulés sans la pression des séries parfaites.</span></li>
+<li><strong>La science des habitudes durables</strong><span>Découvrez des conseils pratiques fondés sur la recherche pour créer des routines durables.</span></li>
+<li><strong>Minuteur de concentration</strong><span>Réservez du temps au travail sans distractions et aux pauses planifiées.</span></li>
+<li><strong>Le premier pas de deux minutes</strong><span>Facilitez le démarrage en réduisant une tâche à sa plus petite première action.</span></li>
+<li><strong>Trois priorités du jour</strong><span>Identifiez les trois choses qui comptent le plus aujourd’hui.</span></li>
+<li><strong>Minuteur d’activités</strong><span>Mesurez le temps consacré à vos activités et réfléchissez à la façon dont vous l’utilisez.</span></li></ul></details>
+<details><summary>Réflexion et action</summary><ul class="features">
+<li><strong>Mon laboratoire personnel</strong><span>Testez différentes approches, notez vos observations et découvrez ce qui vous convient.</span></li>
+<li><strong>Pause avant les achats impulsifs</strong><span>Accordez-vous un temps de réflexion avant de décider d’acheter.</span></li>
+<li><strong>Journal alimentaire en pleine conscience</strong><span>Notez vos repas et observez vos habitudes alimentaires quotidiennes sans jugement.</span></li>
+<li><strong>Chronomètre de course</strong><span>Chronométrez vos courses.</span></li>
+<li><strong>Bibliothèque d’exercices de fitness</strong><span>Découvrez des exercices classés par groupe musculaire.</span></li></ul></details></article>
+<article class="pillar" id="learn"><img class="pillar-art" src="images/learn-library.webp" width="1000" height="563" alt="Bibliothèque chaleureuse avec un livre ouvert et un piano éclairés par le soleil de l’après-midi" loading="lazy"><div class="pillar-head"><h3>Apprendre et découvrir</h3><p>Gardez votre curiosité, lisez davantage et développez vos compétences à votre rythme.</p></div>
+<details><summary>Lecture et connaissances</summary><ul class="features">
+<li><strong>Liseuse EPUB</strong><span>Importez vos propres livres EPUB sans DRM et lisez-les hors ligne.</span></li>
+<li><strong>Dictionnaire personnel</strong><span>Enregistrez les mots que vous rencontrez et retrouvez-les quand vous le souhaitez.</span></li>
+<li><strong>Exercices de mathématiques</strong><span>Entraînez-vous sur des notions de mathématiques du secondaire.</span></li>
+<li><strong>Quiz thématiques</strong><span>Explorez la géographie et d’autres sujets en testant vos connaissances.</span></li></ul></details>
+<details><summary>Musique et réflexion</summary><ul class="features">
+<li><strong>Exercices de piano</strong><span>Apprenez les notes et entraînez-vous à les reconnaître.</span></li>
+<li><strong>Éducation de l’oreille musicale</strong><span>Développez votre capacité à reconnaître les sons et les notions musicales.</span></li>
+<li><strong>Réflexions du jour</strong><span>Consignez vos petites observations et pensées dans un journal privé.</span></li></ul></details></article>
+<article class="pillar" id="connect"><img class="pillar-art" src="images/connect-terrace.webp" width="1000" height="563" alt="Terrasse paisible au crépuscule avec une lanterne et une table propice à la conversation" loading="lazy"><div class="pillar-head"><h3>Créer des liens et s’amuser</h3><p>Prenez du temps pour vos proches et partagez des moments précieux.</p></div>
+<details><summary>Jouer et discuter ensemble</summary><ul class="features">
+<li><strong>Jeu de mimes</strong><span>Mimez les propositions et devinez-les ensemble.</span></li>
+<li><strong>Débats amusants</strong><span>Découvrez des sujets de discussion à aborder sous différents angles.</span></li>
+<li><strong>Conversations chaleureuses</strong><span>Lancez des conversations enrichissantes et agréables.</span></li>
+<li><strong>Devinez la chanson</strong><span>Mettez-vous au défi de reconnaître des chansons.</span></li>
+<li><strong>Quiz de connaissances</strong><span>Testez ensemble vos connaissances.</span></li></ul></details>
+<details><summary>Rester en contact</summary><ul class="features">
+<li><strong>Partager ses habitudes et ses progrès</strong><span>Partagez une habitude ou vos progrès avec une personne de votre choix.</span></li>
+<li><strong>Encourager un ami</strong><span>Créez des messages encourageants et envoyez-les via votre application de messagerie préférée.</span></li>
+<li><strong>Rappels pour rester en contact</strong><span>N’oubliez pas de prendre du temps pour les personnes qui comptent pour vous.</span></li></ul></details></article>
+</div>
+<p class="micro">Le partage est toujours facultatif. Little Heaven prépare le contenu sur votre appareil pour que vous puissiez le partager via une autre application de votre choix.</p>
+</div></section>
+<section class="method" id="approach"><div class="wrap method-layout">
+<div class="method-visual"><img src="images/screen-4.png" alt="Carte Little Heaven avec jardin sur le toit, coin lecture, bord de mer et autres mondes" loading="lazy" width="376" height="846"></div>
+<div><div class="eyebrow">Progresser avec bienveillance</div><h2>Le progrès, pas la perfection.</h2><p>Le développement personnel doit être une source d’encouragement, pas une obligation de plus. Little Heaven vous offre un espace beau et accueillant pour continuer à prendre soin de vous, même lorsque la vie s’accélère.</p>
+<ul class="principles"><li><strong>Commencez petit.</strong><span>Transformez vos grandes ambitions en actions régulières et réalisables.</span></li><li><strong>Avancez sans pression.</strong><span>Pas de séries culpabilisantes. Little Heaven conserve les progrès enregistrés pour que vous puissiez reprendre là où vous en étiez après une journée manquée.</span></li><li><strong>Profitez du chemin.</strong><span>Rendez votre développement personnel un peu plus gratifiant en découvrant des mondes enchanteurs, des paysages paisibles et un compagnon amical.</span></li></ul>
+</div></div></section>
+<section class="landscape-section" aria-label="Jardin sur le toit de Little Heaven"><div class="wrap"><div class="landscape-visual"><div class="landscape-device"><div class="landscape-screen"><img src="images/screen-6.png" alt="Jardin sur le toit au coucher du soleil avec les compagnons de Little Heaven" loading="lazy" width="381" height="852"></div></div></div></div></section>
+<section class="privacy" id="privacy"><div class="wrap privacy-layout">
+<div><div class="eyebrow">Votre vie. Vos données.</div><h2>Gratuit. Privé.<br>À vous d’en profiter.</h2><p>Little Heaven est conçu pour vous aider, pas pour capter votre attention ni collecter vos informations personnelles.</p></div>
+<div><div class="privacy-grid">
+<div class="privacy-item"><strong>100 % gratuit</strong><p>Sans publicité ni achats intégrés.</p></div>
+<div class="privacy-item"><strong>Fonctionne hors ligne</strong><p>Utilisez vos outils sans connexion Internet.</p></div>
+<div class="privacy-item"><strong>Sur votre appareil</strong><p>Sans compte, outils d’analyse ni suivi dans l’application.</p></div>
+<div class="privacy-item"><strong>Vous gardez le contrôle</strong><p>Exportez et importez vos données quand vous le souhaitez.</p></div>
+</div><p class="privacy-note">Les données peuvent quitter votre appareil si vous choisissez de les partager ou de les exporter, ou si la sauvegarde Android est activée. Consultez notre <a href="https://littleheavenhabits.github.io/little-heaven-privacy/">politique de confidentialité</a> pour plus de détails.</p></div>
+</div></section>
+<section class="final-cta"><div class="wrap"><h2>Commencez par un petit pas.</h2><p>Prenez du temps pour ce qui compte, découvrez de nouvelles choses et entretenez les relations auxquelles vous tenez.</p><a class="btn" href="https://play.google.com/store/apps/details?id=app.littleheaven.habits"><span class="playmark" aria-hidden="true"></span>Télécharger Little Heaven Habits</a><p class="micro">Gratuit sur Android. Sans publicité. Sans achats.</p></div></section>
+</main>
+<footer class="foot"><div class="wrap foot-layout"><span>Little Heaven Habits · Little Heaven Studios</span><div class="foot-links"><a href="mailto:little.heaven.habits@gmail.com">Commentaires et contact</a><a href="https://littleheavenhabits.github.io/little-heaven-privacy/">Politique de confidentialité</a><a href="https://littleheavenhabits.github.io/little-heaven-privacy/disclaimer.html">Sécurité et avertissement</a></div></div></footer>
+</body></html>
